@@ -29,7 +29,7 @@ func NewVehicleHandler(gin *gin.Engine, service vehicleService) *Handler {
 
 // Define VehicleRouter
 func (h *Handler) VehicleRouter() {
-	router := h.Group("vehicle")
+	router := h.Group("vehicles")
 
 	// Define routes and call handler for vehicle
 

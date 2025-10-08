@@ -1,0 +1,413 @@
+{
+	"info": {
+		"_postman_id": "edee6d22-5e12-4bc9-822f-1e64118af9b8",
+		"name": "Vehicle Crud - 360",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47853815",
+		"_collection_link": "https://golang-portfolio.postman.co/workspace/Team-Workspace~50e6467c-b8a8-4f3a-8826-147db9190686/collection/47853815-edee6d22-5e12-4bc9-822f-1e64118af9b8?action=share&source=collection_link&creator=47853815"
+	},
+	"item": [
+		{
+			"name": "Create",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"brand\": \"P\",\r\n    \"model\": \"M411A\",\r\n    \"year\": 2024,\r\n    \"price\": 1000000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{BASE_URL}}/vehicles",
+					"host": [
+						"{{BASE_URL}}"
+					],
+					"path": [
+						"vehicles"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Success",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"brand\": \"PAGANI\",\r\n    \"model\": \"M411A\",\r\n    \"year\": 2024,\r\n    \"price\": 1000000\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/vehicles",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"vehicles"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 08 Oct 2025 02:19:13 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "62"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"success create vehicle\",\n    \"status\": true,\n    \"data\": null\n}"
+				}
+			]
+		},
+		{
+			"name": "Get All",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"brand\": \"Toyota\",\r\n    \"model\": \"Sigra\",\r\n    \"year\": 2024,\r\n    \"price\": 1000000\r\n}"
+				},
+				"url": {
+					"raw": "{{BASE_URL}}/vehicles",
+					"host": [
+						"{{BASE_URL}}"
+					],
+					"path": [
+						"vehicles"
+					],
+					"query": [
+						{
+							"key": "search",
+							"value": "",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Success",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"brand\": \"Toyota\",\r\n    \"model\": \"Sigra\",\r\n    \"year\": 2024,\r\n    \"price\": 1000000\r\n}"
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/vehicles",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"vehicles"
+							],
+							"query": [
+								{
+									"key": "search",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 08 Oct 2025 02:20:41 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "551"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"success get vehicle\",\n    \"status\": true,\n    \"data\": [\n        {\n            \"id\": 1,\n            \"brand\": \"Toyota\",\n            \"model\": \"Sigra\",\n            \"year\": 2024,\n            \"Price\": 1000000\n        },\n        {\n            \"id\": 2,\n            \"brand\": \"Ferari\",\n            \"model\": \"Aventador\",\n            \"year\": 2024,\n            \"Price\": 1000000\n        },\n        {\n            \"id\": 3,\n            \"brand\": \"Lamborgini\",\n            \"model\": \"XXR\",\n            \"year\": 2024,\n            \"Price\": 1000000\n        },\n        {\n            \"id\": 4,\n            \"brand\": \"Lamborgini\",\n            \"model\": \"Fanchiano\",\n            \"year\": 2024,\n            \"Price\": 1000000\n        },\n        {\n            \"id\": 5,\n            \"brand\": \"BMW\",\n            \"model\": \"M4\",\n            \"year\": 2024,\n            \"Price\": 1000000\n        },\n        {\n            \"id\": 6,\n            \"brand\": \"PORCHE\",\n            \"model\": \"M4\",\n            \"year\": 2024,\n            \"Price\": 1000000\n        },\n        {\n            \"id\": 7,\n            \"brand\": \"PAGANI\",\n            \"model\": \"M411A\",\n            \"year\": 2024,\n            \"Price\": 1000000\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "Get By Id",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{BASE_URL}}/vehicles/100",
+					"host": [
+						"{{BASE_URL}}"
+					],
+					"path": [
+						"vehicles",
+						"100"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Success",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{BASE_URL}}/vehicles/1",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"vehicles",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 08 Oct 2025 02:28:42 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "130"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"success get vehicle by id\",\n    \"status\": true,\n    \"data\": {\n        \"id\": 1,\n        \"brand\": \"Toyota\",\n        \"model\": \"Sigra\",\n        \"year\": 2024,\n        \"Price\": 1000000\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "Edit",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"brand\": \"Malangans\",\r\n    \"model\": \"YNTKTS\",\r\n    \"year\": 2025,\r\n    \"price\": 1500000\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{BASE_URL}}/vehicles/100",
+					"host": [
+						"{{BASE_URL}}"
+					],
+					"path": [
+						"vehicles",
+						"100"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Success",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"brand\": \"Malangans\",\r\n    \"model\": \"YNTKTS\",\r\n    \"year\": 2025,\r\n    \"price\": 1500000\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/vehicles/100",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"vehicles",
+								"100"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 08 Oct 2025 02:58:35 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "131"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"success update vehicle\",\n    \"status\": true,\n    \"data\": {\n        \"id\": 1,\n        \"brand\": \"Malangans\",\n        \"model\": \"YNTKTS\",\n        \"year\": 2025,\n        \"Price\": 1500000\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "Delete",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "{{BASE_URL}}/vehicles/1",
+					"host": [
+						"{{BASE_URL}}"
+					],
+					"path": [
+						"vehicles",
+						"1"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "Success",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{BASE_URL}}/vehicles/1",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"vehicles",
+								"1"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 08 Oct 2025 02:59:04 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "36"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"success delete vehicle\"\n}"
+				}
+			]
+		},
+		{
+			"name": "ERROR",
+			"request": {
+				"method": "OPTIONS",
+				"header": []
+			},
+			"response": [
+				{
+					"name": "Error Vaalidation",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"brand\": \"P\",\r\n    \"model\": \"M411A\",\r\n    \"year\": 2024,\r\n    \"price\": 1000000\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{BASE_URL}}/vehicles",
+							"host": [
+								"{{BASE_URL}}"
+							],
+							"path": [
+								"vehicles"
+							]
+						}
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 08 Oct 2025 03:46:09 GMT"
+						},
+						{
+							"key": "Content-Length",
+							"value": "57"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"error\": {\n        \"brand\": \"brand must be at least 5 characters\"\n    }\n}"
+				},
+				{
+					"name": "Error  General",
+					"originalRequest": {
+						"method": "OPTIONS",
+						"header": []
+					},
+					"_postman_previewlanguage": "",
+					"header": [],
+					"cookie": [
+						{
+							"expires": "Invalid Date",
+							"domain": "",
+							"path": ""
+						}
+					],
+					"body": "{\r\n    \"error\": \"vehicle not found\"\r\n}"
+				}
+			]
+		}
+	]
+}

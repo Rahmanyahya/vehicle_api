@@ -16,17 +16,17 @@
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
-| POST | `/vehicle` | Create new vehicle |
-| GET | `/vehicle` | Get all vehicles |
-| GET | `/vehicle/:id` | Get vehicle by ID |
-| PUT | `/vehicle/:id` | Update vehicle |
-| DELETE | `/vehicle/:id` | Delete vehicle |
+| POST | `/vehicles` | Create new vehicle |
+| GET | `/vehicles` | Get all vehicles |
+| GET | `/vehicles/:id` | Get vehicle by ID |
+| PUT | `/vehicles/:id` | Update vehicle |
+| DELETE | `/vehicles/:id` | Delete vehicle |
 
 ---
 
 ## ✨ Create Vehicle
 
-**POST** `/vehicle`
+**POST** `/vehicles`
 
 Create a new vehicle record.
 
@@ -71,7 +71,7 @@ Create a new vehicle record.
 
 ## 📖 Get All Vehicles
 
-**GET** `/vehicle`
+**GET** `/vehicles`
 
 Retrieve all vehicles with optional search functionality.
 
@@ -84,8 +84,8 @@ Retrieve all vehicles with optional search functionality.
 ### 📌 Example Request
 
 ```bash
-GET {{BASE_URL}}/vehicle
-GET {{BASE_URL}}/vehicle?brand=Toyota&search=sigra
+GET {{BASE_URL}}/vehicles
+GET {{BASE_URL}}/vehicles?brand=Toyota&search=sigra
 ```
 
 ### ✅ Success Response (200 OK)
@@ -153,7 +153,7 @@ GET {{BASE_URL}}/vehicle?brand=Toyota&search=sigra
 
 ## 🔍 Get Vehicle by ID
 
-**GET** `/vehicle/:id`
+**GET** `/vehicles/:id`
 
 Retrieve a specific vehicle by its ID.
 
@@ -166,7 +166,7 @@ Retrieve a specific vehicle by its ID.
 ### 📌 Example Request
 
 ```bash
-GET {{BASE_URL}}/vehicle/1
+GET {{BASE_URL}}/vehicles/1
 ```
 
 ### ✅ Success Response (200 OK)
@@ -197,7 +197,7 @@ GET {{BASE_URL}}/vehicle/1
 
 ## ✏️ Update Vehicle
 
-**PUT** `/vehicle/:id`
+**PUT** `/vehicles/:id`
 
 Update an existing vehicle record.
 
@@ -221,7 +221,7 @@ Update an existing vehicle record.
 ### 📌 Example Request
 
 ```bash
-PUT {{BASE_URL}}/vehicle/1
+PUT {{BASE_URL}}/vehicles/1
 Content-Type: application/json
 
 {
@@ -260,7 +260,7 @@ Content-Type: application/json
 
 ## 🗑️ Delete Vehicle
 
-**DELETE** `/vehicle/:id`
+**DELETE** `/vehicles/:id`
 
 Delete a vehicle record.
 
@@ -326,7 +326,7 @@ DELETE {{BASE_URL}}/vehicle/1
 
 ### Create Vehicle
 ```bash
-curl -X POST {{BASE_URL}}/vehicle \
+curl -X POST {{BASE_URL}}/vehicles \
   -H "Content-Type: application/json" \
   -d '{
     "brand": "Toyota",
@@ -338,17 +338,17 @@ curl -X POST {{BASE_URL}}/vehicle \
 
 ### Get All Vehicles
 ```bash
-curl -X GET {{BASE_URL}}/vehicle
+curl -X GET {{BASE_URL}}/vehicles
 ```
 
 ### Get Vehicle by ID
 ```bash
-curl -X GET {{BASE_URL}}/vehicle/1
+curl -X GET {{BASE_URL}}/vehicles/1
 ```
 
 ### Update Vehicle
 ```bash
-curl -X PUT {{BASE_URL}}/vehicle/1 \
+curl -X PUT {{BASE_URL}}/vehicles/1 \
   -H "Content-Type: application/json" \
   -d '{
     "brand": "Malangans",
@@ -360,7 +360,7 @@ curl -X PUT {{BASE_URL}}/vehicle/1 \
 
 ### Delete Vehicle
 ```bash
-curl -X DELETE {{BASE_URL}}/vehicle/1
+curl -X DELETE {{BASE_URL}}/vehicles/1
 ```
 
 ---
