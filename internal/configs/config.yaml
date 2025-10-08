@@ -2,7 +2,7 @@ service:
   port: ":8080"
 
 database:
-  urlDatabase: "postgres://openpg:admin123@localhost:5432/vehicle?sslmode=disable"
+  urlDatabase: "postgres://postgres:postgres@localhost:5432/vehicle_db?sslmode=disable"
 
 enviroment:
   mode: "development"
